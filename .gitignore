@@ -1,0 +1,65 @@
+*.pyc
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django
+*.log
+db.sqlite3
+media/
+staticfiles/
+local_settings.py
+.env
+.env.*
+.envrc
+*.secret
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# VS Code / IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Coverage / test outputs
+.coverage
+htmlcov/
+*.cover
+*.log
+nosetests.xml
+coverage.xml
+*.py,cover
+
+# PyInstaller
+*.spec
+build/
+dist/
+
+# Debug Toolbar cache
+debug_toolbar/
+
+# Node / frontend (if applicable)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+#old one
+#/evendor_portal_api/env/
+#*.pyc
+#*.pyc
+#/evendor_portal_api/_lib/__pycache__/
+#/env
+#/evendor_portal_api/media/
